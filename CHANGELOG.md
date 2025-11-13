@@ -1,4 +1,9 @@
 # Changelog
+## [1.4.0] - 2025-06-30
+### Added
+- Update of the codes in "B_extraction_meteorological_records" [#add01EOBSandPET] (https://github.com/thiagovmdon/EStreams/tree/main/code/python/B_extraction_meteorological_records)
+- Update in the code for hydro-meteorological forcings (https://github.com/thiagovmdon/EStreams/tree/main/code/python/C_computation_signatures_and_indices/estreams_hydrometeorological_signatures.ipynb)
+
 ## [1.3.0] - 2025-06-30
 ### Added
 - Addition of the code "estreams_extras_updatedata_basins" [#addedupdatebasins](https://github.com/thiagovmdon/EStreams/tree/main/code/python/E_complementary_extra_codes/estreams_extras_updatedata_basins.ipynb)
